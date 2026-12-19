@@ -51,6 +51,8 @@
                 class="home-hero__image"
                 src="images/hero-fronton.jpg"
                 alt="Playa Frontón in Samaná, Dominican Republic, surrounded by tropical vegetation and dramatic cliffs."
+                loading="eager"
+                fetchpriority="high"
               >
               <figcaption>Playa Frontón, Samaná</figcaption>
             </figure>
@@ -59,6 +61,7 @@
                 class="home-hero__image"
                 src="images/hero-pico-duarte.jpg"
                 alt="Pico Duarte in the Dominican Republic."
+                loading="eager"
               >
               <figcaption>Pico Duarte</figcaption>
             </figure>
@@ -67,6 +70,7 @@
                 class="home-hero__image"
                 src="images/hero-basilica.jpg"
                 alt="Basílica de Higüey in Higüey, Dominican Republic."
+                loading="eager"
               >
               <figcaption>Basílica de Higüey</figcaption>
             </figure>
@@ -94,56 +98,56 @@
 
           <div class="destination-grid">
             <a class="destination-card destination-card--punta-cana" href="destinations.html" data-tilt>
-              <span class="destination-card__surface">
+              <div class="destination-card__surface">
                 <span class="destination-card__image">
                   <img src="images/punta-cana.jpg" alt="Turquoise water and small sailboats off the coast of Punta Cana beneath a bright blue sky." loading="lazy" decoding="async">
                 </span>
-                <span class="destination-card__copy">
+                <div class="destination-card__copy">
                   <span class="home-eyebrow">Featured destination</span>
                   <h3>Punta Cana</h3>
                   <span class="destination-card__description">Known for its Caribbean coast and beach destinations.</span>
                   <span class="destination-card__link">Explore destination <span class="destination-card__arrow" aria-hidden="true">↗</span></span>
-                </span>
-              </span>
+                </div>
+              </div>
             </a>
             <a class="destination-card destination-card--samana" href="destinations.html" data-tilt>
-              <span class="destination-card__surface">
+              <div class="destination-card__surface">
                 <span class="destination-card__image">
                   <img src="images/samana.jpg" alt="Salto El Limón waterfall descending into a pool surrounded by tropical greenery." loading="lazy" decoding="async">
                 </span>
-                <span class="destination-card__copy">
+                <div class="destination-card__copy">
                   <span class="home-eyebrow">Featured destination</span>
                   <h3>Samaná</h3>
                   <span class="destination-card__description">Explore a peninsula of coastal scenery and natural attractions.</span>
                   <span class="destination-card__link">Explore destination <span class="destination-card__arrow" aria-hidden="true">↗</span></span>
-                </span>
-              </span>
+                </div>
+              </div>
             </a>
             <a class="destination-card destination-card--puerto-plata" href="destinations.html" data-tilt>
-              <span class="destination-card__surface">
+              <div class="destination-card__surface">
                 <span class="destination-card__image">
                   <img src="images/puerto-plata.jpg" alt="Stone walls and rounded towers of Fortaleza San Felipe beneath a blue sky." loading="lazy" decoding="async">
                 </span>
-                <span class="destination-card__copy">
+                <div class="destination-card__copy">
                   <span class="home-eyebrow">Featured destination</span>
                   <h3>Puerto Plata</h3>
                   <span class="destination-card__description">Discover northern coastal scenery and historic sites.</span>
                   <span class="destination-card__link">Explore destination <span class="destination-card__arrow" aria-hidden="true">↗</span></span>
-                </span>
-              </span>
+                </div>
+              </div>
             </a>
             <a class="destination-card destination-card--santo-domingo" href="destinations.html" data-tilt>
-              <span class="destination-card__surface">
+              <div class="destination-card__surface">
                 <span class="destination-card__image">
                   <img src="images/santo-domingo.jpg" alt="Visitors beside turquoise water inside the limestone caverns of Los Tres Ojos." loading="lazy" decoding="async">
                 </span>
-                <span class="destination-card__copy">
+                <div class="destination-card__copy">
                   <span class="home-eyebrow">Featured destination</span>
                   <h3>Santo Domingo</h3>
                   <span class="destination-card__description">Explore the capital's historic district and urban culture.</span>
                   <span class="destination-card__link">Explore destination <span class="destination-card__arrow" aria-hidden="true">↗</span></span>
-                </span>
-              </span>
+                </div>
+              </div>
             </a>
           </div>
         </div>
@@ -176,12 +180,13 @@
               </button>
             </div>
 
-            <article class="home-quiz__result" aria-live="polite" aria-atomic="true" hidden>
+            <article class="home-quiz__result" aria-labelledby="quiz-result-heading" aria-live="polite" aria-atomic="true" hidden>
+              <h3 class="visually-hidden" id="quiz-result-heading">Your travel match</h3>
               <section class="home-quiz__result-hero" aria-labelledby="quiz-result-name">
-                <img class="home-quiz__result-primary-image" alt="" loading="lazy" decoding="async">
+                <img class="home-quiz__result-primary-image" src="images/destinations-hero.webp" alt="Turquoise water meeting a white-sand beach at Bahía de las Águilas in Pedernales." loading="lazy" decoding="async">
                 <div class="home-quiz__result-hero-copy">
                   <p class="home-eyebrow">YOUR PERFECT MATCH</p>
-                  <h3 class="home-quiz__result-name" id="quiz-result-name" tabindex="-1"></h3>
+                  <h4 class="home-quiz__result-name" id="quiz-result-name" tabindex="-1">Your perfect match</h4>
                   <p class="home-quiz__result-description"></p>
                   <ul class="home-quiz__result-badges" aria-label="Your top travel preferences"></ul>
                   <a class="button home-quiz__result-link" href="destinations.html">Explore destination <span aria-hidden="true">→</span></a>
@@ -196,8 +201,8 @@
                   </section>
                   <aside class="home-quiz__secondary" aria-labelledby="quiz-secondary-name">
                     <p class="home-eyebrow">ANOTHER PLACE TO LOVE</p>
-                    <img class="home-quiz__secondary-image" alt="" loading="lazy" decoding="async">
-                    <h3 class="home-quiz__secondary-name" id="quiz-secondary-name"></h3>
+                    <img class="home-quiz__secondary-image" src="images/san-rafael.webp" alt="Playa San Rafael on the coast of Barahona, where mountains, river, and sea meet." loading="lazy" decoding="async">
+                    <h4 class="home-quiz__secondary-name" id="quiz-secondary-name">Another place to love</h4>
                     <p class="home-quiz__secondary-description"></p>
                   </aside>
                 </div>
@@ -260,7 +265,7 @@
             <article class="home-preview-card home-preview-card--food">
               <figure class="home-preview-card__image">
                 <img
-                  src="images/food-preview.jpg"
+                  src="images/food-preview.webp"
                   alt="A flat lay of Dominican-style dishes with rice, beans, meat, eggs, plantains, and bowls of stew and juice on a turquoise table."
                   loading="lazy"
                   decoding="async"

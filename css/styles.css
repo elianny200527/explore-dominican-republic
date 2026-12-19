@@ -2641,7 +2641,7 @@
   min-width: 0;
 }
 
-.home-page .home-quiz__result h4 {
+.home-page .home-quiz__activity-section h4 {
   margin-block-end: var(--space-3);
   color: var(--primary-800);
 }
@@ -2699,6 +2699,7 @@
 .home-page .home-quiz__secondary-name {
   margin-block-end: var(--space-2);
   color: var(--primary-900);
+  font-size: var(--text-size-xl);
 }
 
 .home-page .home-quiz__secondary-description {
