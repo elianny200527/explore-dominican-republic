@@ -17,6 +17,7 @@ if (siteMenu) {
 
   wideLayout.addEventListener("change", syncMenuWithViewport);
   window.addEventListener("resize", syncMenuWithViewport);
+  document.documentElement.classList.add("navigation-js-ready");
 }
 
 const homePage = document.querySelector(".home-page");

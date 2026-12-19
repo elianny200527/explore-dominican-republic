@@ -246,6 +246,10 @@
   padding-block: var(--section-spacing);
 }
 
+.about-creator__inner {
+  container-type: inline-size;
+}
+
 .about-section-heading {
   max-width: 58rem;
   margin-block-end: var(--space-8);
@@ -613,6 +617,13 @@
 @media (min-width: 64rem) {
   .about-color-list {
     grid-template-columns: repeat(6, minmax(0, 1fr));
+  }
+}
+
+/* Stack the creator's story when enlarged text makes the columns too narrow. */
+@container (max-width: 38rem) {
+  .about-creator__body {
+    grid-template-columns: minmax(0, 1fr);
   }
 }
 
@@ -1743,15 +1754,12 @@
 
   .site-menu {
     flex: 0 1 auto;
-  }
-
-  .site-menu {
     display: flex;
     align-items: center;
     gap: var(--space-4);
   }
 
-  .site-menu__toggle {
+  .navigation-js-ready .site-menu__toggle {
     display: none;
   }
 
@@ -4119,6 +4127,7 @@ html.culture-page {
 .destinations-page .destinations-hero__inner {
   position: relative;
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   align-items: end;
   min-height: inherit;
   padding-block: var(--space-8);
@@ -4145,7 +4154,7 @@ html.culture-page {
   font-size: clamp(2.4rem, 7vw, 5.5rem);
   letter-spacing: -0.04em;
   line-height: 0.98;
-  overflow-wrap: normal;
+  overflow-wrap: break-word;
   text-wrap: balance;
 }
 
@@ -4158,6 +4167,7 @@ html.culture-page {
 }
 
 .destinations-page .destinations-hero__button {
+  max-width: 100%;
   border-color: var(--brand-200);
   color: var(--primary-900);
   background: var(--brand-200);
@@ -4181,6 +4191,7 @@ html.culture-page {
   display: inline-flex;
   align-items: center;
   gap: var(--space-2);
+  min-width: 0;
 }
 
 .destinations-page .destinations-hero__arrow {
@@ -4983,6 +4994,8 @@ html.culture-page {
   grid-template-columns: repeat(12, minmax(0, 1fr));
   align-items: center;
   gap: var(--space-4);
+  /* Keep the twelve grid gutters within the container at enlarged text sizes. */
+  column-gap: min(var(--space-4), 8%);
   min-width: 0;
 }
 
@@ -5428,7 +5441,7 @@ html.culture-page {
 .travel-tips-page h2,
 .travel-tips-page h3,
 .travel-tips-page h4 {
-  overflow-wrap: normal;
+  overflow-wrap: break-word;
   word-break: normal;
   hyphens: none;
 }
@@ -5575,6 +5588,7 @@ html.culture-page {
 
 .travel-tips-page .travel-essentials__grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-4);
 }
 
@@ -5626,6 +5640,7 @@ html.culture-page {
 
 .travel-tips-page .travel-weather__grid {
   display: grid;
+  grid-template-columns: minmax(0, 1fr);
   gap: var(--space-4);
 }
 
@@ -5783,6 +5798,7 @@ html.culture-page {
 
 .travel-tips-page .travel-flashcards__controls {
   display: flex;
+  flex-wrap: wrap;
   align-items: center;
   justify-content: center;
   gap: var(--space-6);
