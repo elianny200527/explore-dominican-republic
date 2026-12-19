@@ -1,0 +1,316 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Home | Explore Dominican Republic</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body class="home-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <div class="home-scroll-progress" aria-hidden="true">
+      <span></span>
+    </div>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-brand" href="index.html">Explore Dominican Republic</a>
+
+        <details class="site-menu">
+          <summary class="site-menu__toggle">Menu</summary>
+          <nav class="primary-navigation" aria-label="Main navigation">
+            <ul class="primary-navigation__list">
+              <li><a href="index.html" aria-current="page">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="culture.html">Culture</a></li>
+              <li><a href="food.html">Food</a></li>
+              <li><a href="travel-tips.html">Travel Tips</a></li>
+              <li><a href="about.html">About</a></li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="home-hero" aria-labelledby="hero-heading">
+        <div class="container home-hero__inner">
+          <div class="home-hero__copy">
+            <p class="home-eyebrow">Explore Dominican Republic</p>
+            <h1 id="hero-heading">Discover <span>the Dominican Republic.</span></h1>
+            <p class="home-hero__intro">Explore a country with more to discover than its beautiful beaches.</p>
+            <a class="button home-button" href="destinations.html" data-magnetic>
+              <span class="home-button__content">Explore destinations <span aria-hidden="true">→</span></span>
+            </a>
+          </div>
+
+          <div class="home-hero__gallery" role="group" aria-label="Hero carousel image placeholders">
+            <figure class="home-hero__slide home-hero__slide--main">
+              <img
+                class="home-hero__image"
+                src="images/hero-fronton.jpg"
+                alt="Playa Frontón in Samaná, Dominican Republic, surrounded by tropical vegetation and dramatic cliffs."
+              >
+              <figcaption>Playa Frontón, Samaná</figcaption>
+            </figure>
+            <figure class="home-hero__slide home-hero__slide--secondary">
+              <img
+                class="home-hero__image"
+                src="images/hero-pico-duarte.jpg"
+                alt="Pico Duarte in the Dominican Republic."
+              >
+              <figcaption>Pico Duarte</figcaption>
+            </figure>
+            <figure class="home-hero__slide home-hero__slide--tertiary">
+              <img
+                class="home-hero__image"
+                src="images/hero-basilica.jpg"
+                alt="Basílica de Higüey in Higüey, Dominican Republic."
+              >
+              <figcaption>Basílica de Higüey</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-intro home-reveal" aria-labelledby="intro-heading">
+        <div class="container home-intro__inner">
+          <p class="home-eyebrow">A place to explore</p>
+          <h2 id="intro-heading">More than beautiful beaches.</h2>
+          <p>Beyond the turquoise waters lies a country rich in history, breathtaking landscapes, music, flavor, and traditions.</p>
+        </div>
+      </section>
+
+      <section class="home-destinations home-reveal" aria-labelledby="destinations-heading">
+        <div class="container">
+          <div class="home-section-heading">
+            <div>
+              <p class="home-eyebrow">Find your next stop</p>
+              <h2 id="destinations-heading">Featured destinations</h2>
+            </div>
+            <a class="home-text-link" href="destinations.html">Explore all destinations <span aria-hidden="true">→</span></a>
+          </div>
+
+          <div class="destination-grid">
+            <a class="destination-card destination-card--punta-cana" href="destinations.html" data-tilt>
+              <span class="destination-card__surface">
+                <span class="destination-card__image">
+                  <img src="images/punta-cana.jpg" alt="Turquoise water and small sailboats off the coast of Punta Cana beneath a bright blue sky." loading="lazy" decoding="async">
+                </span>
+                <span class="destination-card__copy">
+                  <span class="home-eyebrow">Featured destination</span>
+                  <h3>Punta Cana</h3>
+                  <span class="destination-card__description">Known for its Caribbean coast and beach destinations.</span>
+                  <span class="destination-card__link">Explore destination <span class="destination-card__arrow" aria-hidden="true">↗</span></span>
+                </span>
+              </span>
+            </a>
+            <a class="destination-card destination-card--samana" href="destinations.html" data-tilt>
+              <span class="destination-card__surface">
+                <span class="destination-card__image">
+                  <img src="images/samana.jpg" alt="Salto El Limón waterfall descending into a pool surrounded by tropical greenery." loading="lazy" decoding="async">
+                </span>
+                <span class="destination-card__copy">
+                  <span class="home-eyebrow">Featured destination</span>
+                  <h3>Samaná</h3>
+                  <span class="destination-card__description">Explore a peninsula of coastal scenery and natural attractions.</span>
+                  <span class="destination-card__link">Explore destination <span class="destination-card__arrow" aria-hidden="true">↗</span></span>
+                </span>
+              </span>
+            </a>
+            <a class="destination-card destination-card--puerto-plata" href="destinations.html" data-tilt>
+              <span class="destination-card__surface">
+                <span class="destination-card__image">
+                  <img src="images/puerto-plata.jpg" alt="Stone walls and rounded towers of Fortaleza San Felipe beneath a blue sky." loading="lazy" decoding="async">
+                </span>
+                <span class="destination-card__copy">
+                  <span class="home-eyebrow">Featured destination</span>
+                  <h3>Puerto Plata</h3>
+                  <span class="destination-card__description">Discover northern coastal scenery and historic sites.</span>
+                  <span class="destination-card__link">Explore destination <span class="destination-card__arrow" aria-hidden="true">↗</span></span>
+                </span>
+              </span>
+            </a>
+            <a class="destination-card destination-card--santo-domingo" href="destinations.html" data-tilt>
+              <span class="destination-card__surface">
+                <span class="destination-card__image">
+                  <img src="images/santo-domingo.jpg" alt="Visitors beside turquoise water inside the limestone caverns of Los Tres Ojos." loading="lazy" decoding="async">
+                </span>
+                <span class="destination-card__copy">
+                  <span class="home-eyebrow">Featured destination</span>
+                  <h3>Santo Domingo</h3>
+                  <span class="destination-card__description">Explore the capital's historic district and urban culture.</span>
+                  <span class="destination-card__link">Explore destination <span class="destination-card__arrow" aria-hidden="true">↗</span></span>
+                </span>
+              </span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="home-quiz home-reveal" aria-labelledby="quiz-heading">
+        <div class="container home-quiz__inner">
+          <div class="home-quiz__copy">
+            <p class="home-eyebrow">Made for your kind of trip</p>
+            <h2 id="quiz-heading">Find your Dominican escape.</h2>
+            <p class="home-quiz__subtitle">Your interests. Your adventure. Your Dominican Republic.</p>
+            <noscript>
+              <p class="home-quiz__fallback">Enable JavaScript to take the quiz, or <a href="destinations.html">browse the destinations</a>.</p>
+            </noscript>
+          </div>
+          <form class="home-quiz__form" id="travel-quiz">
+            <div class="home-quiz__progress-wrap">
+              <div class="home-quiz__progress-copy">
+                <span id="quiz-step-label">Question 1 of 6</span>
+                <span id="quiz-progress-label" aria-live="polite">0 of 6 answered</span>
+              </div>
+              <progress class="home-quiz__progress" id="quiz-progress" value="0" max="6" aria-label="Travel quiz completion"></progress>
+            </div>
+
+            <div class="home-quiz__steps"></div>
+            <div class="home-quiz__controls">
+              <button class="home-quiz__back" type="button" disabled>Back</button>
+              <button class="button home-button home-quiz__next" type="submit" data-magnetic disabled>
+                <span class="home-button__content">Continue</span>
+              </button>
+            </div>
+
+            <article class="home-quiz__result" aria-live="polite" aria-atomic="true" hidden>
+              <section class="home-quiz__result-hero" aria-labelledby="quiz-result-name">
+                <img class="home-quiz__result-primary-image" alt="" loading="lazy" decoding="async">
+                <div class="home-quiz__result-hero-copy">
+                  <p class="home-eyebrow">YOUR PERFECT MATCH</p>
+                  <h3 class="home-quiz__result-name" id="quiz-result-name" tabindex="-1"></h3>
+                  <p class="home-quiz__result-description"></p>
+                  <ul class="home-quiz__result-badges" aria-label="Your top travel preferences"></ul>
+                  <a class="button home-quiz__result-link" href="destinations.html">Explore destination <span aria-hidden="true">→</span></a>
+                </div>
+              </section>
+
+              <div class="home-quiz__result-body">
+                <div class="home-quiz__result-feature-row">
+                  <section class="home-quiz__activity-section" aria-labelledby="quiz-activities-heading">
+                    <h4 id="quiz-activities-heading">Three experiences picked for you</h4>
+                    <ul class="home-quiz__activity-list"></ul>
+                  </section>
+                  <aside class="home-quiz__secondary" aria-labelledby="quiz-secondary-name">
+                    <p class="home-eyebrow">ANOTHER PLACE TO LOVE</p>
+                    <img class="home-quiz__secondary-image" alt="" loading="lazy" decoding="async">
+                    <h3 class="home-quiz__secondary-name" id="quiz-secondary-name"></h3>
+                    <p class="home-quiz__secondary-description"></p>
+                  </aside>
+                </div>
+
+                <div class="home-quiz__details">
+                  <details class="home-quiz__details-item">
+                    <summary>Your suggested itinerary</summary>
+                    <ol class="home-quiz__itinerary-list"></ol>
+                    <p class="home-quiz__planning-note" hidden>For longer trips, check transport, availability, and dates before making plans.</p>
+                  </details>
+                  <details class="home-quiz__details-item">
+                    <summary>See all destination matches</summary>
+                    <p class="home-quiz__tie-note" hidden></p>
+                    <p class="home-quiz__score-note">Preference-based points on a 0–24 scale, not probabilities. The possible maximum varies by destination: Punta Cana 22, Samaná 22, Puerto Plata 20, and Santo Domingo 21.</p>
+                    <ol class="home-quiz__score-list"></ol>
+                  </details>
+                  <details class="home-quiz__details-item">
+                    <summary>Your travel preferences</summary>
+                    <ul class="home-quiz__preference-list"></ul>
+                  </details>
+                </div>
+
+                <div class="home-quiz__result-actions">
+                  <button class="home-quiz__edit" type="button">Edit answers</button>
+                  <button class="button home-quiz__restart" type="button">Start again</button>
+                </div>
+              </div>
+            </article>
+          </form>
+        </div>
+      </section>
+
+      <section class="home-previews home-reveal" aria-labelledby="previews-heading">
+        <div class="container">
+          <header class="home-previews__heading">
+            <p class="home-eyebrow">Discover our roots</p>
+            <h2 id="previews-heading">The soul of our island.</h2>
+          </header>
+
+          <div class="home-previews__grid">
+            <article class="home-preview-card home-preview-card--culture">
+              <figure class="home-preview-card__image">
+                <img
+                  src="images/culture-preview.jpg"
+                  alt="A smiling Dominican folk dancer in a traditional blue, white, and red dress."
+                  loading="lazy"
+                  decoding="async"
+                >
+              </figure>
+              <div class="home-preview-card__copy">
+                <p class="home-preview-card__subtitle">Culture &amp; traditions</p>
+                <h3>Feel the rhythm.</h3>
+                <a class="home-preview-card__arrow home-preview-card__arrow--culture" href="culture.html" data-preview-magnetic>
+                  <span class="home-preview-card__arrow-icon" aria-hidden="true">↗</span>
+                  <span class="visually-hidden">Explore culture and traditions</span>
+                </a>
+              </div>
+            </article>
+
+            <article class="home-preview-card home-preview-card--food">
+              <figure class="home-preview-card__image">
+                <img
+                  src="images/food-preview.jpg"
+                  alt="A flat lay of Dominican-style dishes with rice, beans, meat, eggs, plantains, and bowls of stew and juice on a turquoise table."
+                  loading="lazy"
+                  decoding="async"
+                >
+              </figure>
+              <div class="home-preview-card__copy">
+                <p class="home-preview-card__subtitle">Food &amp; gastronomy</p>
+                <h3>Taste the island.</h3>
+                <a class="home-preview-card__arrow home-preview-card__arrow--food" href="food.html" data-preview-magnetic>
+                  <span class="home-preview-card__arrow-icon" aria-hidden="true">↗</span>
+                  <span class="visually-hidden">Explore Dominican food and gastronomy</span>
+                </a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer alternate">
+      <div class="container site-footer__inner">
+        <div class="site-footer__main">
+          <div class="site-footer__brand-block">
+            <a class="site-footer__brand" href="index.html">Explore Dominican Republic<span class="site-footer__brand-period">.</span></a>
+            <p>Made with love for the island we call home.</p>
+          </div>
+          <nav class="footer-navigation" aria-labelledby="footer-explore-heading">
+            <h2 class="footer-navigation__heading" id="footer-explore-heading">Explore</h2>
+            <ul class="footer-navigation__list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="culture.html">Culture</a></li>
+              <li><a href="food.html">Food</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-navigation" aria-labelledby="footer-journey-heading">
+            <h2 class="footer-navigation__heading" id="footer-journey-heading">Your journey</h2>
+            <ul class="footer-navigation__list">
+              <li><a href="travel-tips.html">Travel Tips</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="about.html#media-credits">Media Credits</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="site-footer__bottom">
+          <p>© 2026 Explore Dominican Republic</p>
+          <p>Designed by Elianny Mosquea</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

@@ -1,0 +1,425 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Destinations | Explore Dominican Republic</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body class="destinations-page">
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-brand" href="index.html">Explore Dominican Republic</a>
+        <details class="site-menu">
+          <summary class="site-menu__toggle">Menu</summary>
+          <nav class="primary-navigation" aria-label="Main navigation">
+            <ul class="primary-navigation__list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html" aria-current="page">Destinations</a></li>
+              <li><a href="culture.html">Culture</a></li>
+              <li><a href="food.html">Food</a></li>
+              <li><a href="travel-tips.html">Travel Tips</a></li>
+              <li><a href="about.html">About</a></li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="destinations-hero" aria-labelledby="destinations-hero-heading">
+        <img
+          class="destinations-hero__image"
+          src="images/destinations-hero.jpeg"
+          alt="Turquoise water meeting a white-sand beach at Bahía de las Águilas in Pedernales."
+          width="2400"
+          height="1600"
+          fetchpriority="high"
+          decoding="async"
+        >
+        <div class="destinations-hero__overlay" aria-hidden="true"></div>
+        <div class="container destinations-hero__inner">
+          <div class="destinations-hero__copy">
+            <p class="destinations-hero__eyebrow">Find your next adventure</p>
+            <h1 id="destinations-hero-heading">One island. Endless discoveries.</h1>
+            <p class="destinations-hero__description">From untouched beaches to vibrant cities, find your own piece of paradise.</p>
+            <a class="button destinations-hero__button" href="#interactive-map" data-magnetic>
+              <span class="destinations-hero__button-content">
+                Explore the island
+                <span class="destinations-hero__arrow" aria-hidden="true">↓</span>
+              </span>
+            </a>
+          </div>
+          <p class="destinations-hero__location">Bahía de las Águilas · Pedernales</p>
+        </div>
+      </section>
+      <div class="container page-content">
+        <section class="destination-map-section" id="interactive-map" aria-labelledby="interactive-map-heading" tabindex="-1">
+          <div class="destination-map-section__heading">
+            <p class="destination-map-section__eyebrow">Explore the island</p>
+            <h2 id="interactive-map-heading">Find your paradise.</h2>
+            <p>Select a destination and discover what makes it special.</p>
+          </div>
+
+          <div class="destination-map-layout">
+            <div class="destination-map">
+              <div class="destination-map__canvas">
+                <div class="destination-map__country" aria-hidden="true"></div>
+                <img
+                  class="destination-map__boundaries"
+                  src="images/dominican-republic-map.png"
+                  alt=""
+                  width="1280"
+                  height="880"
+                  loading="lazy"
+                  decoding="async"
+                  aria-hidden="true"
+                >
+                <span class="destination-map__ocean-label destination-map__ocean-label--atlantic">Atlantic Ocean</span>
+                <span class="destination-map__ocean-label destination-map__ocean-label--caribbean">Caribbean Sea</span>
+
+                <button
+                  class="destination-map__marker destination-map__marker--puerto-plata"
+                  type="button"
+                  data-destination="puerto-plata"
+                  aria-label="Select Puerto Plata"
+                  aria-pressed="false"
+                >
+                  <span class="destination-map__marker-dot" aria-hidden="true"></span>
+                  <span class="destination-map__marker-label">Puerto Plata</span>
+                </button>
+                <button
+                  class="destination-map__marker destination-map__marker--samana"
+                  type="button"
+                  data-destination="samana"
+                  aria-label="Select Samaná"
+                  aria-pressed="true"
+                >
+                  <span class="destination-map__marker-dot" aria-hidden="true"></span>
+                  <span class="destination-map__marker-label">Samaná</span>
+                </button>
+                <button
+                  class="destination-map__marker destination-map__marker--punta-cana"
+                  type="button"
+                  data-destination="punta-cana"
+                  aria-label="Select Punta Cana"
+                  aria-pressed="false"
+                >
+                  <span class="destination-map__marker-dot" aria-hidden="true"></span>
+                  <span class="destination-map__marker-label">Punta Cana</span>
+                </button>
+                <button
+                  class="destination-map__marker destination-map__marker--santo-domingo"
+                  type="button"
+                  data-destination="santo-domingo"
+                  aria-label="Select Santo Domingo"
+                  aria-pressed="false"
+                >
+                  <span class="destination-map__marker-dot" aria-hidden="true"></span>
+                  <span class="destination-map__marker-label">Santo Domingo</span>
+                </button>
+              </div>
+
+              <div class="destination-map__selectors" role="group" aria-label="Choose a destination">
+                <button type="button" data-destination="puerto-plata" aria-pressed="false">Puerto Plata</button>
+                <button type="button" data-destination="samana" aria-pressed="true">Samaná</button>
+                <button type="button" data-destination="punta-cana" aria-pressed="false">Punta Cana</button>
+                <button type="button" data-destination="santo-domingo" aria-pressed="false">Santo Domingo</button>
+              </div>
+            </div>
+
+            <article class="destination-details" aria-labelledby="destination-details-title">
+              <div class="destination-details__image-wrap">
+                <img
+                  class="destination-details__image"
+                  src="images/samana.jpg"
+                  alt="Salto El Limón waterfall descending into a pool surrounded by tropical greenery."
+                  width="800"
+                  height="600"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </div>
+              <div class="destination-details__copy">
+                <p class="destination-details__eyebrow">Featured destination</p>
+                <h3 id="destination-details-title">Samaná</h3>
+                <p class="destination-details__description">Hidden beaches, tropical waterfalls, and unforgettable natural landscapes.</p>
+                <ul class="destination-details__tags" aria-label="Destination highlights">
+                  <li>Nature</li>
+                  <li>Waterfalls</li>
+                  <li>Adventure</li>
+                </ul>
+                <a class="destination-details__link" href="#samana" data-destination-link data-map-magnetic aria-label="Explore Samaná">
+                  <span aria-hidden="true">→</span>
+                  <span class="visually-hidden" data-destination-link-label>Explore Samaná</span>
+                </a>
+              </div>
+              <p class="visually-hidden" role="status" aria-live="polite" aria-atomic="true" data-destination-status></p>
+            </article>
+          </div>
+        </section>
+        <section class="content-section destination-gallery-section" aria-labelledby="destination-gallery-heading">
+          <div class="destination-gallery-section__heading">
+            <p class="destination-gallery-section__eyebrow">Explore your way</p>
+            <h2 id="destination-gallery-heading">What's your kind of adventure?</h2>
+            <p>Find the perfect destination based on what you love.</p>
+          </div>
+
+          <div class="destination-gallery-filters" role="group" aria-label="Filter destinations by experience">
+            <button type="button" class="destination-gallery-filter is-active" data-gallery-filter="all" aria-pressed="true">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"></circle><path d="M4 12h16M12 4c2.3 2.2 3.5 4.9 3.5 8S14.3 17.8 12 20M12 4c-2.3 2.2-3.5 4.9-3.5 8S9.7 17.8 12 20"></path></svg>
+              <span>All</span>
+            </button>
+            <button type="button" class="destination-gallery-filter" data-gallery-filter="beaches" aria-pressed="false">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M3 16c2.2-2 4.4-2 6.6 0s4.4 2 6.6 0 4.4-2 5.8-.8M3 20c2.2-2 4.4-2 6.6 0s4.4 2 6.6 0 4.4-2 5.8-.8M12 3v8m-3-5 3 3 3-3"></path></svg>
+              <span>Beaches</span>
+            </button>
+            <button type="button" class="destination-gallery-filter" data-gallery-filter="nature" aria-pressed="false">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M19.5 4.5c-8.3 0-13 3.2-13 8.6a5.4 5.4 0 0 0 5.4 5.4c5.4 0 7.6-5.7 7.6-14Z"></path><path d="M4 21c2.3-5 6-8.8 11-11.5"></path></svg>
+              <span>Nature</span>
+            </button>
+            <button type="button" class="destination-gallery-filter" data-gallery-filter="history" aria-pressed="false">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m3 9 9-5 9 5M5 10v8m4-8v8m6-8v8m4-8v8M3 20h18M3 18h18"></path></svg>
+              <span>History</span>
+            </button>
+            <button type="button" class="destination-gallery-filter" data-gallery-filter="adventure" aria-pressed="false">
+              <svg aria-hidden="true" viewBox="0 0 24 24"><path d="m3 20 7-13 4 7 2-3 5 9H3Z"></path><path d="m10 7 2 3 2-2"></path></svg>
+              <span>Adventure</span>
+            </button>
+          </div>
+
+          <div class="destination-gallery" data-destination-gallery role="group" aria-label="Destination gallery">
+            <article class="destination-gallery-panel is-active" id="punta-cana" tabindex="-1" aria-label="Punta Cana destination" data-gallery-destination="punta-cana" data-categories="beaches adventure">
+              <img class="destination-gallery-panel__image" src="images/punta-cana.jpg" alt="Turquoise water and small sailboats off the coast of Punta Cana." width="800" height="1000" loading="lazy" decoding="async">
+              <span class="destination-gallery-panel__number" aria-hidden="true">01</span>
+              <button class="destination-gallery-panel__select" type="button" aria-label="Select Punta Cana" aria-pressed="true" aria-expanded="true">
+                <span class="destination-gallery-panel__name destination-gallery-panel__name--vertical" aria-hidden="true">Punta Cana</span>
+                <span class="destination-gallery-panel__name destination-gallery-panel__name--horizontal" aria-hidden="true">Punta Cana</span>
+              </button>
+              <div class="destination-gallery-panel__copy">
+                <p class="destination-gallery-panel__subtitle">Paradise by the sea</p>
+                <p class="destination-gallery-panel__description">White sand and turquoise waters.</p>
+                <ul class="destination-gallery-panel__categories" aria-label="Categories">
+                  <li>Beaches</li>
+                  <li>Adventure</li>
+                </ul>
+              </div>
+              <a class="destination-gallery-panel__explore" href="#punta-cana" aria-label="Explore Punta Cana">
+                <span class="destination-gallery-panel__explore-icon" aria-hidden="true">→</span>
+              </a>
+            </article>
+
+            <article class="destination-gallery-panel" id="samana" tabindex="-1" aria-label="Samaná destination" data-gallery-destination="samana" data-categories="beaches nature adventure">
+              <img class="destination-gallery-panel__image" src="images/samana.jpg" alt="Salto El Limón waterfall descending into a pool surrounded by tropical greenery." width="800" height="1000" loading="lazy" decoding="async">
+              <span class="destination-gallery-panel__number" aria-hidden="true">02</span>
+              <button class="destination-gallery-panel__select" type="button" aria-label="Select Samaná" aria-pressed="false" aria-expanded="false">
+                <span class="destination-gallery-panel__name destination-gallery-panel__name--vertical" aria-hidden="true">Samaná</span>
+                <span class="destination-gallery-panel__name destination-gallery-panel__name--horizontal" aria-hidden="true">Samaná</span>
+              </button>
+              <div class="destination-gallery-panel__copy">
+                <p class="destination-gallery-panel__subtitle">Into the wild</p>
+                <p class="destination-gallery-panel__description">Discover hidden waterfalls and tropical landscapes.</p>
+                <ul class="destination-gallery-panel__categories" aria-label="Categories">
+                  <li>Beaches</li>
+                  <li>Nature</li>
+                  <li>Adventure</li>
+                </ul>
+              </div>
+              <a class="destination-gallery-panel__explore" href="#samana" aria-label="Explore Samaná">
+                <span class="destination-gallery-panel__explore-icon" aria-hidden="true">→</span>
+              </a>
+            </article>
+
+            <article class="destination-gallery-panel" id="puerto-plata" tabindex="-1" aria-label="Puerto Plata destination" data-gallery-destination="puerto-plata" data-categories="beaches nature history adventure">
+              <img class="destination-gallery-panel__image" src="images/puerto-plata.jpg" alt="Stone walls and rounded towers of Fortaleza San Felipe in Puerto Plata." width="800" height="1000" loading="lazy" decoding="async">
+              <span class="destination-gallery-panel__number" aria-hidden="true">03</span>
+              <button class="destination-gallery-panel__select" type="button" aria-label="Select Puerto Plata" aria-pressed="false" aria-expanded="false">
+                <span class="destination-gallery-panel__name destination-gallery-panel__name--vertical" aria-hidden="true">Puerto Plata</span>
+                <span class="destination-gallery-panel__name destination-gallery-panel__name--horizontal" aria-hidden="true">Puerto Plata</span>
+              </button>
+              <div class="destination-gallery-panel__copy">
+                <p class="destination-gallery-panel__subtitle">Beyond the coast</p>
+                <p class="destination-gallery-panel__description">Mountains, beaches, and historic treasures.</p>
+                <ul class="destination-gallery-panel__categories" aria-label="Categories">
+                  <li>Beaches</li>
+                  <li>Nature</li>
+                  <li>History</li>
+                  <li>Adventure</li>
+                </ul>
+              </div>
+              <a class="destination-gallery-panel__explore" href="#puerto-plata" aria-label="Explore Puerto Plata">
+                <span class="destination-gallery-panel__explore-icon" aria-hidden="true">→</span>
+              </a>
+            </article>
+
+            <article class="destination-gallery-panel" id="santo-domingo" tabindex="-1" aria-label="Santo Domingo destination" data-gallery-destination="santo-domingo" data-categories="history">
+              <img class="destination-gallery-panel__image" src="images/santo-domingo.jpg" alt="Visitors beside turquoise water inside the limestone caverns of Los Tres Ojos." width="800" height="1000" loading="lazy" decoding="async">
+              <span class="destination-gallery-panel__number" aria-hidden="true">04</span>
+              <button class="destination-gallery-panel__select" type="button" aria-label="Select Santo Domingo" aria-pressed="false" aria-expanded="false">
+                <span class="destination-gallery-panel__name destination-gallery-panel__name--vertical" aria-hidden="true">Santo Domingo</span>
+                <span class="destination-gallery-panel__name destination-gallery-panel__name--horizontal" aria-hidden="true">Santo Domingo</span>
+              </button>
+              <div class="destination-gallery-panel__copy">
+                <p class="destination-gallery-panel__subtitle">Where history lives</p>
+                <p class="destination-gallery-panel__description">Walk through centuries of culture.</p>
+                <ul class="destination-gallery-panel__categories" aria-label="Categories">
+                  <li>History</li>
+                </ul>
+              </div>
+              <a class="destination-gallery-panel__explore" href="#santo-domingo" aria-label="Explore Santo Domingo">
+                <span class="destination-gallery-panel__explore-icon" aria-hidden="true">→</span>
+              </a>
+            </article>
+          </div>
+          <p class="destination-gallery-count" data-gallery-count role="status" aria-live="polite" aria-atomic="true">Showing 4 destinations</p>
+        </section>
+
+        <section class="hidden-gems-section" aria-labelledby="hidden-gems-heading">
+          <div class="hidden-gems-section__inner">
+            <header class="hidden-gems-section__heading">
+              <p class="hidden-gems-section__eyebrow">The island less traveled</p>
+              <h2 id="hidden-gems-heading">There's so much more to discover.</h2>
+            </header>
+
+            <div class="hidden-gems-list">
+              <article class="hidden-gem hidden-gem--dunas">
+                <figure class="hidden-gem__media">
+                  <img
+                    class="hidden-gem__image"
+                    src="images/dunas-bani.jpg"
+                    alt="The dunes and coastal landscape of Baní, Peravia."
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <figcaption class="hidden-gem__number" aria-hidden="true">01</figcaption>
+                </figure>
+                <div class="hidden-gem__copy">
+                  <p class="hidden-gem__province">Peravia</p>
+                  <h3 class="hidden-gem__title">Dunas de Baní</h3>
+                  <p class="hidden-gem__description">A desert by the Caribbean Sea.</p>
+                </div>
+              </article>
+
+              <article class="hidden-gem hidden-gem--san-rafael">
+                <figure class="hidden-gem__media">
+                  <img
+                    class="hidden-gem__image"
+                    src="images/san-rafael.jpeg"
+                    alt="Playa San Rafael on the coast of Barahona, where mountains, river, and sea meet."
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <figcaption class="hidden-gem__number" aria-hidden="true">02</figcaption>
+                </figure>
+                <div class="hidden-gem__copy">
+                  <p class="hidden-gem__province">Barahona</p>
+                  <h3 class="hidden-gem__title">Playa San Rafael</h3>
+                  <p class="hidden-gem__description">Where the mountains, river, and sea come together.</p>
+                </div>
+              </article>
+
+              <article class="hidden-gem hidden-gem--el-morro">
+                <figure class="hidden-gem__media">
+                  <img
+                    class="hidden-gem__image"
+                    src="images/el-morro.jpeg"
+                    alt="El Morro rising over the coastline in Monte Cristi."
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <figcaption class="hidden-gem__number" aria-hidden="true">03</figcaption>
+                </figure>
+                <div class="hidden-gem__copy">
+                  <p class="hidden-gem__province">Monte Cristi</p>
+                  <h3 class="hidden-gem__title">El Morro</h3>
+                  <p class="hidden-gem__description">Where the mountains meet the sea.</p>
+                </div>
+              </article>
+
+              <article class="hidden-gem hidden-gem--aguas-blancas">
+                <figure class="hidden-gem__media">
+                  <img
+                    class="hidden-gem__image"
+                    src="images/aguas-blancas.jpeg"
+                    alt="Salto de Aguas Blancas waterfall descending through the Dominican highlands."
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <figcaption class="hidden-gem__number" aria-hidden="true">04</figcaption>
+                </figure>
+                <div class="hidden-gem__copy">
+                  <p class="hidden-gem__province">La Vega</p>
+                  <h3 class="hidden-gem__title">Salto de Aguas Blancas</h3>
+                  <p class="hidden-gem__description">Discover the beauty of the Dominican highlands.</p>
+                </div>
+              </article>
+
+              <article class="hidden-gem hidden-gem--lago-enriquillo">
+                <figure class="hidden-gem__media">
+                  <img
+                    class="hidden-gem__image"
+                    src="images/lago-enriquillo.jpeg"
+                    alt="A panoramic view of Lago Enriquillo, the largest lake in the Caribbean."
+                    loading="lazy"
+                    decoding="async"
+                  >
+                  <figcaption class="hidden-gem__number" aria-hidden="true">05</figcaption>
+                </figure>
+                <div class="hidden-gem__copy">
+                  <p class="hidden-gem__province">Independencia and Bahoruco</p>
+                  <h3 class="hidden-gem__title">Lago Enriquillo</h3>
+                  <p class="hidden-gem__description">Discover the largest lake in the Caribbean.</p>
+                </div>
+              </article>
+            </div>
+
+            <div class="hidden-gems-cta">
+              <p class="hidden-gems-cta__statement">The adventure doesn't end here.</p>
+              <a class="button hidden-gems-cta__button" href="culture.html" data-magnetic>
+                Discover our culture
+                <span aria-hidden="true">↗</span>
+              </a>
+            </div>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer alternate">
+      <div class="container site-footer__inner">
+        <div class="site-footer__main">
+          <div class="site-footer__brand-block">
+            <a class="site-footer__brand" href="index.html">Explore Dominican Republic<span class="site-footer__brand-period">.</span></a>
+            <p>Made with love for the island we call home.</p>
+          </div>
+          <nav class="footer-navigation" aria-labelledby="footer-explore-heading">
+            <h2 class="footer-navigation__heading" id="footer-explore-heading">Explore</h2>
+            <ul class="footer-navigation__list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="culture.html">Culture</a></li>
+              <li><a href="food.html">Food</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-navigation" aria-labelledby="footer-journey-heading">
+            <h2 class="footer-navigation__heading" id="footer-journey-heading">Your journey</h2>
+            <ul class="footer-navigation__list">
+              <li><a href="travel-tips.html">Travel Tips</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="about.html#media-credits">Media Credits</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="site-footer__bottom">
+          <p>© 2026 Explore Dominican Republic</p>
+          <p>Designed by Elianny Mosquea</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/destinations.js" defer></script>
+  </body>
+</html>

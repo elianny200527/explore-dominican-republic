@@ -1,0 +1,367 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Food | Explore Dominican Republic</title>
+    <link rel="stylesheet" href="css/tokens.css">
+    <link rel="stylesheet" href="css/styles.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header">
+      <div class="container site-header__inner">
+        <a class="site-brand" href="index.html">Explore Dominican Republic</a>
+        <details class="site-menu">
+          <summary class="site-menu__toggle">Menu</summary>
+          <nav class="primary-navigation" aria-label="Main navigation">
+            <ul class="primary-navigation__list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="culture.html">Culture</a></li>
+              <li><a href="food.html" aria-current="page">Food</a></li>
+              <li><a href="travel-tips.html">Travel Tips</a></li>
+              <li><a href="about.html">About</a></li>
+            </ul>
+          </nav>
+        </details>
+      </div>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+      <section class="food-hero" aria-labelledby="food-hero-heading">
+        <div class="container food-hero__inner">
+          <header class="food-hero__intro">
+            <p class="food-hero__eyebrow" data-food-reveal="eyebrow">THE FLAVORS OF OUR ISLAND</p>
+            <h1 class="food-hero__heading" id="food-hero-heading" data-food-reveal="heading">Good food. Great memories.</h1>
+            <p class="food-hero__description" data-food-reveal="description">Every Dominican dish tells a story of family, tradition, and love.</p>
+            <a class="food-hero__button" href="#iconic-dishes" data-food-magnetic data-food-reveal="button">
+              <span class="food-hero__button-content">
+                <span>Discover our flavors</span>
+                <span class="food-hero__arrow" aria-hidden="true">↓</span>
+              </span>
+            </a>
+          </header>
+          <figure class="food-hero__media">
+            <img
+              class="food-hero__image"
+              src="images/food-preview.jpg"
+              alt="A flat lay of Dominican-style dishes with rice, beans, meat, eggs, plantains, and bowls of stew and juice on a turquoise table."
+              width="6779"
+              height="4519"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+              data-food-parallax
+            >
+          </figure>
+        </div>
+      </section>
+      <section class="food-dishes" id="iconic-dishes" aria-labelledby="food-dishes-heading">
+        <div class="container food-dishes__inner">
+          <header class="food-dishes__intro">
+            <p class="food-dishes__eyebrow">THE ESSENTIALS</p>
+            <h2 class="food-dishes__heading" id="food-dishes-heading">Three dishes. A thousand memories.</h2>
+            <p class="food-dishes__description">Get to know the dishes that define our Dominican table.</p>
+          </header>
+
+          <div class="food-dishes__tabs" data-dish-tabs hidden>
+            <button class="food-dishes__tab" id="dish-tab-mangu" type="button" data-dish-tab="mangu" aria-controls="dish-panel-mangu">Mangú</button>
+            <button class="food-dishes__tab" id="dish-tab-sancocho" type="button" data-dish-tab="sancocho" aria-controls="dish-panel-sancocho">Sancocho</button>
+            <button class="food-dishes__tab" id="dish-tab-bandera" type="button" data-dish-tab="bandera" aria-controls="dish-panel-bandera">La bandera</button>
+          </div>
+
+          <div class="food-dishes__panels" data-dish-panels>
+            <article class="food-dishes__panel" id="dish-panel-mangu" data-dish-panel="mangu">
+              <figure class="food-dishes__media">
+                <img
+                  class="food-dishes__image"
+                  src="images/food-mangu.jpeg"
+                  alt="Mashed green plantains served with fried eggs, Dominican salami, fried cheese, and red onions."
+                  width="5320"
+                  height="3547"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </figure>
+              <div class="food-dishes__content">
+                <p class="food-dishes__number" aria-hidden="true">01</p>
+                <p class="food-dishes__subtitle">THE PERFECT BREAKFAST</p>
+                <h3 class="food-dishes__name" id="dish-name-mangu">Mangú</h3>
+                <p class="food-dishes__description">Mashed green plantains traditionally served with fried eggs, Dominican salami, fried cheese, and red onions.</p>
+                <p class="food-dishes__ingredients-label" id="dish-ingredients-mangu">MAIN INGREDIENTS</p>
+                <ul class="food-dishes__ingredients" aria-labelledby="dish-ingredients-mangu">
+                  <li>Green plantains</li>
+                  <li>Eggs</li>
+                  <li>Dominican salami</li>
+                  <li>Fried cheese</li>
+                  <li>Red onions</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="food-dishes__panel" id="dish-panel-sancocho" data-dish-panel="sancocho">
+              <figure class="food-dishes__media">
+                <img
+                  class="food-dishes__image"
+                  src="images/food-sancocho.jpeg"
+                  alt="A bowl of Dominican sancocho with yuca, chicken, pork, and squash, served with white rice and a spoon."
+                  width="4282"
+                  height="2836"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </figure>
+              <div class="food-dishes__content">
+                <p class="food-dishes__number" aria-hidden="true">02</p>
+                <p class="food-dishes__subtitle">A BOWL FULL OF TRADITION</p>
+                <h3 class="food-dishes__name" id="dish-name-sancocho">Sancocho</h3>
+                <p class="food-dishes__description">A hearty stew that brings Dominican families together on special occasions.</p>
+                <p class="food-dishes__ingredients-label" id="dish-ingredients-sancocho">MAIN INGREDIENTS</p>
+                <ul class="food-dishes__ingredients" aria-labelledby="dish-ingredients-sancocho">
+                  <li>Meat</li>
+                  <li>Yuca</li>
+                  <li>Plantains</li>
+                  <li>Pumpkin</li>
+                  <li>Herbs</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="food-dishes__panel" id="dish-panel-bandera" data-dish-panel="bandera">
+              <figure class="food-dishes__media">
+                <img
+                  class="food-dishes__image food-dishes__image--bandera"
+                  src="images/food-bandera.jpeg"
+                  alt="White rice, red beans, stewed chicken, and salad arranged on a plate over dark wood."
+                  width="2752"
+                  height="1536"
+                  loading="lazy"
+                  decoding="async"
+                >
+              </figure>
+              <div class="food-dishes__content">
+                <p class="food-dishes__number" aria-hidden="true">03</p>
+                <p class="food-dishes__subtitle">OUR EVERYDAY FAVORITE</p>
+                <h3 class="food-dishes__name" id="dish-name-bandera">La bandera</h3>
+                <p class="food-dishes__description">The classic Dominican lunch, named after our national flag. A delicious combination enjoyed in Dominican homes.</p>
+                <p class="food-dishes__ingredients-label" id="dish-ingredients-bandera">MAIN INGREDIENTS</p>
+                <ul class="food-dishes__ingredients" aria-labelledby="dish-ingredients-bandera">
+                  <li>White rice</li>
+                  <li>Red beans</li>
+                  <li>Stewed chicken</li>
+                  <li>Salad</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section class="food-street" id="street-food" aria-labelledby="food-street-heading">
+        <div class="container food-street__inner">
+          <header class="food-street__intro">
+            <p class="food-street__eyebrow" data-street-reveal="eyebrow">FROM THE STREETS</p>
+            <h2 class="food-street__heading" id="food-street-heading" data-street-reveal="heading">The streets taste better.</h2>
+            <p class="food-street__description" data-street-reveal="description">Discover the irresistible flavors you'll find on Dominican streets.</p>
+          </header>
+
+          <div class="food-street__gallery" data-street-gallery>
+            <button
+              class="food-street__arrow-button food-street__arrow-button--previous"
+              type="button"
+              data-street-previous
+              aria-label="Show previous street foods"
+              aria-controls="street-food-gallery-viewport"
+              disabled
+              hidden
+            >
+              <span class="food-street__arrow" data-street-magnetic aria-hidden="true">←</span>
+            </button>
+
+            <div
+              class="food-street__viewport"
+              id="street-food-gallery-viewport"
+              data-street-viewport
+              role="region"
+              aria-label="Street food gallery, horizontally scrollable"
+              tabindex="0"
+            >
+              <ul class="food-street__track">
+                <li class="food-street__card" data-street-reveal="card">
+                  <article>
+                    <figure class="food-street__media">
+                      <img
+                        class="food-street__image food-street__image--chimi"
+                        src="images/food-chimi.jpeg"
+                        alt="A close-up of a Dominican chimi burger with meat, tomato, shredded cabbage, and sauce."
+                        width="5964"
+                        height="3976"
+                        loading="lazy"
+                        decoding="async"
+                        draggable="false"
+                      >
+                    </figure>
+                    <h3 class="food-street__title">Chimi</h3>
+                    <p class="food-street__card-description">Our iconic street burger.</p>
+                  </article>
+                </li>
+                <li class="food-street__card" data-street-reveal="card">
+                  <article>
+                    <figure class="food-street__media">
+                      <img
+                        class="food-street__image"
+                        src="images/food-yaniqueque.jpeg"
+                        alt="Golden fried yaniqueques arranged on a dark plate."
+                        width="6384"
+                        height="4256"
+                        loading="lazy"
+                        decoding="async"
+                        draggable="false"
+                      >
+                    </figure>
+                    <h3 class="food-street__title">Yaniqueques</h3>
+                    <p class="food-street__card-description">A crispy beachside favorite.</p>
+                  </article>
+                </li>
+                <li class="food-street__card" data-street-reveal="card">
+                  <article>
+                    <figure class="food-street__media">
+                      <img
+                        class="food-street__image"
+                        src="images/food-pastelitos.jpeg"
+                        alt="Golden-brown pastelitos with tomato salsa on a green plate."
+                        width="5000"
+                        height="5000"
+                        loading="lazy"
+                        decoding="async"
+                        draggable="false"
+                      >
+                    </figure>
+                    <h3 class="food-street__title">Pastelitos</h3>
+                    <p class="food-street__card-description">Small bites, big flavors.</p>
+                  </article>
+                </li>
+                <li class="food-street__card" data-street-reveal="card">
+                  <article>
+                    <figure class="food-street__media">
+                      <img
+                        class="food-street__image"
+                        src="images/food-yaroa.jpeg"
+                        alt="A plate of Dominican yaroa topped with melted cheese, fries, and meat."
+                        width="1280"
+                        height="960"
+                        loading="lazy"
+                        decoding="async"
+                        draggable="false"
+                      >
+                    </figure>
+                    <h3 class="food-street__title">Yaroa</h3>
+                    <p class="food-street__card-description">The ultimate comfort food.</p>
+                  </article>
+                </li>
+              </ul>
+            </div>
+
+            <button
+              class="food-street__arrow-button food-street__arrow-button--next"
+              type="button"
+              data-street-next
+              aria-label="Show next street foods"
+              aria-controls="street-food-gallery-viewport"
+              hidden
+            >
+              <span class="food-street__arrow" data-street-magnetic aria-hidden="true">→</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <section class="food-desserts" id="desserts" aria-labelledby="food-desserts-heading">
+        <div class="container food-desserts__inner">
+          <header class="food-desserts__intro">
+            <p class="food-desserts__eyebrow" data-dessert-reveal="eyebrow">A SWEET ENDING</p>
+            <h2 class="food-desserts__heading" id="food-desserts-heading" data-dessert-reveal="heading">There's always room for dessert.</h2>
+            <p class="food-desserts__description" data-dessert-reveal="description">Sweet traditions that bring us back home.</p>
+          </header>
+
+          <div class="food-desserts__grid">
+            <article class="food-desserts__item" data-dessert-reveal="item">
+              <figure class="food-desserts__media">
+                <img
+                  class="food-desserts__image"
+                  src="images/food-habichuelas.jpg"
+                  alt="A bowl of habichuelas con dulce, a sweet bean, milk, sugar, and spice dessert."
+                  loading="lazy"
+                  decoding="async"
+                  data-food-parallax
+                >
+              </figure>
+              <h3 class="food-desserts__name">Habichuelas con dulce</h3>
+              <p class="food-desserts__description">A sweet Easter tradition made with beans, milk, sugar, and spices.</p>
+            </article>
+
+            <article class="food-desserts__item" data-dessert-reveal="item">
+              <figure class="food-desserts__media">
+                <img
+                  class="food-desserts__image"
+                  src="images/food-dulce-de-coco.jpeg"
+                  alt="A serving of coconut candy, known as dulce de coco."
+                  loading="lazy"
+                  decoding="async"
+                  data-food-parallax
+                >
+              </figure>
+              <h3 class="food-desserts__name">Dulce de coco</h3>
+              <p class="food-desserts__description">A sweet taste of the Caribbean made with coconut and sugar.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="food-cta" aria-labelledby="food-cta-heading">
+        <div class="container food-cta__inner">
+          <p class="food-cta__eyebrow">READY FOR YOUR ADVENTURE?</p>
+          <h2 class="food-cta__heading" id="food-cta-heading">Come hungry. Leave happy.</h2>
+          <a class="food-cta__button" href="travel-tips.html" data-food-magnetic>
+            <span class="food-cta__button-content" data-food-magnetic-content>Explore our travel tips ↗</span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer alternate">
+      <div class="container site-footer__inner">
+        <div class="site-footer__main">
+          <div class="site-footer__brand-block">
+            <a class="site-footer__brand" href="index.html">Explore Dominican Republic<span class="site-footer__brand-period">.</span></a>
+            <p>Made with love for the island we call home.</p>
+          </div>
+          <nav class="footer-navigation" aria-labelledby="footer-explore-heading">
+            <h2 class="footer-navigation__heading" id="footer-explore-heading">Explore</h2>
+            <ul class="footer-navigation__list">
+              <li><a href="index.html">Home</a></li>
+              <li><a href="destinations.html">Destinations</a></li>
+              <li><a href="culture.html">Culture</a></li>
+              <li><a href="food.html">Food</a></li>
+            </ul>
+          </nav>
+          <nav class="footer-navigation" aria-labelledby="footer-journey-heading">
+            <h2 class="footer-navigation__heading" id="footer-journey-heading">Your journey</h2>
+            <ul class="footer-navigation__list">
+              <li><a href="travel-tips.html">Travel Tips</a></li>
+              <li><a href="about.html">About</a></li>
+              <li><a href="about.html#media-credits">Media Credits</a></li>
+            </ul>
+          </nav>
+        </div>
+        <div class="site-footer__bottom">
+          <p>© 2026 Explore Dominican Republic</p>
+          <p>Designed by Elianny Mosquea</p>
+        </div>
+      </div>
+    </footer>
+    <script src="js/navigation.js" defer></script>
+    <script src="js/food.js" defer></script>
+  </body>
+</html>

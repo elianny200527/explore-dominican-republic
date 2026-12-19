@@ -215,11 +215,11 @@ I want to use bold, thick, and slightly rounded typography for my headings to cr
 
 ## Layout
 
-I want to create a modern and dynamic layout with large images, bold headings, generous spacing, and colorful sections. On mobile devices, the content will be organized in a single column for easy navigation. On larger screens, I want to use multiple columns, asymmetrical layouts, and large visual elements to create a more engaging experience. The layout should feel organized, spacious, tropical, and consistent across all five pages.
+I want to create a modern and dynamic layout with large images, bold headings, generous spacing, and colorful sections. On mobile devices, the content will be organized in a single column for easy navigation. On larger screens, I want to use multiple columns, asymmetrical layouts, and large visual elements to create a more engaging experience. The layout should feel organized, spacious, tropical, and consistent across all six pages.
 
 ## Responsive layout
 
-
+The completed site uses a mobile-first fluid grid and flex layout. Major layout changes begin at the 42rem, 48rem, 56rem, 64rem, and 80rem breakpoints. Mobile uses single-column sections and a collapsed details-based Menu; tablets introduce two-column grids and wider navigation; desktop layouts use wider multi-column grids, editorial image compositions, and fully visible header navigation. The travel essentials cards use one column on narrow screens, two columns on tablets, and four columns on wide screens.
 
 ## Elevation and Depth
 

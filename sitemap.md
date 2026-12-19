@@ -15,54 +15,55 @@
 
 ### Home
 
-- Hero section with large photographs of the Dominican Republic.
-- Interactive image carousel featuring different destinations.
+- Editorial hero section with a large three-image photographic collage featuring Playa Frontón, Pico Duarte, and the Basílica de Higüey.
 - Introduction to the Dominican Republic.
 - Featured destination cards with links to the Destinations page.
-- Interactive travel quiz that recommends destinations based on visitors' interests and trip duration.
+- Six-question Travel Match Quiz with weighted destination scoring, a primary and secondary recommendation, personalized activities, and a suggested itinerary.
 - Preview of Dominican culture and traditional food.
 - Links to explore other pages.
+
+The Home hero uses a static photographic collage rather than manual carousel controls.
 
 ### Destinations
 
 - Introduction to the main tourist destinations.
-- Destination cards for Punta Cana, Samaná, Puerto Plata, and Santo Domingo.
-- Photographs and descriptions of each destination.
+- Interactive expanding destination gallery for Punta Cana, Samaná, Puerto Plata, and Santo Domingo.
 - Interactive filters for beaches, nature, history, and adventure.
-- Planned interactive map where visitors can select different destinations.
-- Information about popular attractions and activities.
+- Interactive map with selectable destinations and a dynamic information panel.
+- Editorial Hidden Gems photo essay featuring Dunas de Baní, Playa San Rafael, El Morro, Salto de Aguas Blancas, and Lago Enriquillo.
+- Closing link from the Hidden Gems section to Dominican culture.
 
 ### Culture
 
-- Introduction to Dominican culture and identity.
-- Information about Dominican traditions and celebrations.
-- Sections about merengue and bachata.
-- Interactive photo gallery featuring Dominican culture.
-- Video or audio content related to Dominican music and traditions.
+- Editorial traditions and celebrations section featuring Dominican Carnival, the Monument to the Heroes of the Restoration in Santiago, and traditional Dominican art.
+- “It’s a Dominican thing” editorial section about dominoes, cafecito, and community life at the colmado.
+- Interactive Merengue and Bachata music experience with genre buttons that update the featured song, artist, description, instruments, and video.
+- Privacy-enhanced YouTube embeds with native playback controls and direct YouTube fallback links.
+
+The Culture page uses editorial photograph sections and a music selector rather than a separate interactive culture photo gallery.
 
 ### Food
 
-- Introduction to traditional Dominican cuisine.
-- Featured dishes such as mangú, sancocho, and la bandera dominicana.
-- Large photographs of traditional dishes.
-- Interactive food cards that expand to show ingredients and additional information.
-- Information about Dominican food traditions.
+- Editorial hero introducing Dominican food with a panoramic photograph and a link to iconic dishes.
+- Interactive iconic-dishes section with accessible tabs for mangú, sancocho, and la bandera dominicana, including photographs, descriptions, and main ingredients.
+- Horizontal street-food gallery featuring Chimi, Yaniqueques, Pastelitos, and Yaroa, with scroll-snap, touch, mouse-drag, and arrow-button navigation.
+- Desserts section with editorial photographs for Habichuelas con dulce and Dulce de coco, descriptions, and a staggered desktop layout.
+- Compact closing call to action linking to `travel-tips.html`.
 
 ### Travel Tips
 
-- Practical information for visitors.
-- Information about weather and the best time to visit.
-- Transportation, currency, and language tips.
-- General travel and safety recommendations.
-- Interactive FAQ accordion that allows visitors to open and close answers.
+- Panoramic hero with a link to the Travel Essentials section.
+- Responsive information cards covering currency, language, electricity, and transportation.
+- Seasonal weather guidance, including an Atlantic hurricane-season note.
+- Interactive five-expression Dominican Spanish flashcards, with a readable phrase list when JavaScript is unavailable.
+- Native FAQ accordions, a safety reminder, and links to official tourism, immigration, and hurricane resources.
 
 ### About
 
-- Introduction to the creator of the website.
-- My personal connection to the Dominican Republic.
-- The purpose and inspiration behind this project.
-- Information about the website and its development.
-- Content and media credits.
+- Editorial hero with a panoramic Playa Frontón photograph.
+- Creator introduction with personal background and project details.
+- Caribbean Pop colors, typography, technologies, design process, and inspiration links.
+- Media credits organized into native accordions for Home, Destinations, Culture, Food, and Travel Tips.
 
 ## Navigation
 

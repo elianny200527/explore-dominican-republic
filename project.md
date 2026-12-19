@@ -24,6 +24,20 @@ The website will include six pages: Home, Destinations, Culture, Food, Travel Ti
 
 The content will include destination descriptions, cultural information, traditional dishes, travel recommendations, and my personal connection to the Dominican Republic.
 
+The Destinations page will pair its interactive map and featured-destination gallery with an editorial Hidden Gems photo essay featuring Dunas de Baní, Playa San Rafael, El Morro, Salto de Aguas Blancas, and Lago Enriquillo, followed by a link to Culture.
+
+The Culture page will feature an interactive Merengue and Bachata music experience with privacy-enhanced YouTube embeds and direct video links.
+
+Its editorial traditions and celebrations section will feature Dominican Carnival, the Monument to the Heroes of the Restoration in Santiago, and traditional Dominican art.
+
+The Culture page will also include an editorial “It’s a Dominican thing” section about dominoes, cafecito, and community life at the colmado.
+
+The Food page is organized into five sections: an editorial hero, iconic dishes, street food, desserts, and a closing call to action. Its iconic dishes section features an accessible selector for Mangú, Sancocho, and la bandera dominicana, with photographs, descriptions, and main ingredients. The street-food section uses a responsive horizontal gallery for Chimi, Yaniqueques, Pastelitos, and Yaroa, with touch, drag, and button navigation. The desserts section pairs Habichuelas con dulce and Dulce de coco photographs with descriptions. The closing call to action links visitors to Travel Tips.
+
+The About page introduces the creator, presents the project's Caribbean Pop palette and typography, explains the design process, and organizes media credits by page.
+
+The Travel Tips page brings together travel essentials, seasonal weather guidance, Dominican Spanish flashcards, and an accessible FAQ with safety advice and official travel-resource links. Travel details that can vary or change direct visitors to official sources for current information.
+
 The website will include at least four real photographs and additional media, such as videos or audio related to Dominican culture and tourism.
 
 Repeated components will include navigation, buttons, image cards, section headings, and the footer. These components will create a consistent visual experience throughout the website.
@@ -70,29 +84,27 @@ The website will include several interactive features that encourage visitors to
 
 Primary interactive features:
 
-- Travel quiz: On the Home page, visitors will answer questions about their travel interests and trip duration. The website will display destination recommendations based on their answers. This will help visitors discover places that match their preferences.
+- Travel Match Quiz: On the Home page, visitors will answer six weighted questions about experiences, atmosphere, travel companions, budget, trip length, and their ideal day. Scores across the four featured destinations determine a primary match, one secondary match, personalized activities, and a suggested itinerary.
 
-- Destination filters: On the Destinations page, visitors will select categories such as beaches, nature, history, and adventure. The displayed destination cards will update based on the selected category, making it easier to find relevant places.
+- Destination gallery and filters: On the Destinations page, visitors can select the featured-destination map panel and use category filters to update the expanding destination gallery for beaches, nature, history, and adventure.
 
-Additional planned interactive features:
+Additional interactive features:
 
-- An image carousel on the Home page with manual navigation controls.
-- An interactive map on the Destinations page.
-- An interactive photo gallery on the Culture page.
-- Expandable food cards with ingredients and additional information on the Food page.
-- An expandable FAQ section on the Travel Tips page.
+- A static, three-image collage in the Home hero creates the large photographic introduction; manual carousel controls were not added.
+- An interactive map on the Destinations page updates the destination information panel when a location is selected.
+- An accessible Merengue and Bachata music selector on the Culture page updates the song, artist, description, instruments, and embedded player or YouTube fallback.
+- Accessible dish tabs and a touch-, drag-, and arrow-controlled street-food gallery on the Food page.
+- Dominican Spanish flashcards and native FAQ accordions on the Travel Tips page.
+- Native media-credit accordions on the About page.
 
-All interactive features will be designed with accessibility in mind, including keyboard navigation, visible focus states, clear labels, and support for reduced motion preferences.
+All interactive features are designed with accessibility in mind, including keyboard navigation, visible focus states, clear labels, native HTML controls where appropriate, and support for reduced motion preferences.
 
-The travel quiz and destination filters will be the main priorities. Additional features will be developed depending on the available time.
+The travel quiz and destination gallery remain the main destination-planning experiences. The Home hero and Culture sections use editorial layouts rather than adding the separate carousel and Culture photo-gallery features that were considered during planning.
 
 ## Open decisions
 
 - Select the final photographs and verify their licenses.
-- Choose the video or audio content for the Culture page.
-- Decide the final questions and recommendation logic for the travel quiz.
-- Define the categories for each destination.
-- Decide how to build the interactive map.
-- Determine which additional interactive features can be completed within the project timeline.
+- Confirm current travel information with official sources because visa, weather, and emergency details can change.
+- Monitor embedded Culture videos and preserve the direct YouTube links as fallbacks.
 - Update the Figma sitemap and wireframes to include the About page and new interactive features.
-- Finalize the content and layout of each page during development.
+- Finalize any remaining photography and licensing documentation for the About media credits.
