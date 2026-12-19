@@ -129,7 +129,6 @@
   const expressionFace = page.querySelector("[data-flashcard-expression]");
   const meaningFace = page.querySelector("[data-flashcard-meaning]");
   const announcement = page.querySelector("[data-flashcard-announcement]");
-  const counter = page.querySelector("[data-flashcard-counter]");
   const currentCounter = page.querySelector("[data-flashcard-current]");
   const controls = page.querySelector("[data-flashcard-controls]");
   const pagination = page.querySelector("[data-flashcard-pagination]");
@@ -144,7 +143,6 @@
     || !expressionFace
     || !meaningFace
     || !announcement
-    || !counter
     || !currentCounter
     || !controls
     || !pagination
@@ -186,7 +184,6 @@
     expressionFace.textContent = item.expression;
     meaningFace.textContent = item.meaning;
     currentCounter.textContent = number;
-    counter.setAttribute("aria-label", `Card ${currentIndex + 1} of ${expressions.length}`);
 
     pageButtons.forEach((button, index) => {
       const phrase = expressions[index].expression;

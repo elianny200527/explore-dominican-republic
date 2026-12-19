@@ -1,84 +1,95 @@
 1. HTML Syntax & Semantics
 Status: Clearly Meets
-Evidence: All six pages use a shared header, main, nav, and footer, such as [index.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/index.html>:16), [travel-tips.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/travel-tips.html>:13), and [about.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/about.html>:13). Each page has one primary h1, with sections using h2 and local content using h3 or h4. The no-JavaScript fallback and native details elements are appropriate semantic choices.
-Suggestions: Continue checking heading hierarchy in nested result and accordion content. In particular, verify that lower-level headings such as [culture.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/culture.html>:237) and [index.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/index.html>:194) remain subordinate to the nearest h2. A validator pass would also help catch less obvious nesting mistakes.
+Evidence: All six pages use a shared header, main, nav, and footer, such as [index.html](index.html), [travel-tips.html](travel-tips.html), and [about.html](about.html). Each page has one primary h1, with sections using h2 and local content using h3 or h4. The Home card nesting, quiz result headings and image attributes, and Travel Tips counter label were corrected. The project owner reports that all six local pages passed W3C validation; Home and Travel Tips were also validated locally during the latest fixes.
+Suggestions: Revalidate after future HTML changes and continue checking the heading hierarchy and accessibility of dynamically generated content. A validator pass does not establish that every accessibility issue has been resolved.
+
 2. CSS Syntax & Organization
 Status: Clearly Meets
-Evidence: css/styles.css is divided into clear shared and page-specific sections, with selectors organized around named components and comments marking major areas. [css/tokens.css](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/css/tokens.css>:1) provides centralized fonts, colors, spacing, typography, and radii.
-Suggestions: The stylesheet is very large, so the most important improvement is preventing more selectors from becoming deeply page-specific duplicates. A future pass could identify repeated button and card patterns that could be simplified into shared component styles without changing the visual design.
+Evidence: [css/styles.css](css/styles.css) is divided into shared and page-specific sections, with named component selectors and comments marking major areas. [css/tokens.css](css/tokens.css) centralizes fonts, colors, spacing, typography, and radii.
+Suggestions: The stylesheet is very large. When making future changes, look for repeated button and card patterns that could be simplified without changing the visual design or introducing overly broad selectors.
+
 3. Responsive Layout: Media Queries
 Status: Clearly Meets
-Evidence: The project uses major breakpoints at 42rem, 48rem, 56rem, 64rem, and 80rem in [css/styles.css](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/css/styles.css>:5996). The Travel Tips cards move from one column to two at 42rem and four at 64rem, while the Home quiz and destination layouts change at 48rem and 64rem. Browser testing at approximately 390px, 768px, and 1280px found no document-wide horizontal scrolling.
-Suggestions: The intentional horizontal street-food gallery can look like overflow in static inspection, but it is contained within its viewport in [css/styles.css](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/css/styles.css>:1193). Continue regularly testing at intermediate widths around 700–900px, where grids and expanded navigation can become the most crowded.
+Evidence: Major breakpoints occur at 42rem, 48rem, 56rem, 64rem, and 80rem in [css/styles.css](css/styles.css). Travel Tips cards move from one column to two at 42rem and four at 64rem. Local browser tests covered mobile and desktop widths; checks at 375px and 1440px found no document-wide horizontal scrolling across the six pages.
+Suggestions: Continue testing intermediate widths around 700–900px, where grids and expanded navigation can become crowded. The horizontal Food gallery is intentional and is contained within its own viewport.
+
 4. Responsive Layout: Fluid Layout
 Status: Clearly Meets
-Evidence: CSS Grid and Flexbox are used throughout, with minmax(0, ...), percentages, viewport-based type, and container widths. The global container is constrained by --page-width: 1280px in [css/tokens.css](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/css/tokens.css>:130), but it remains fluid within that limit. Several Home and Destination layouts use 12-column grids and responsive fr tracks.
-Suggestions: Review a few fixed-height or fixed-width components, especially the 480px destination gallery at [css/styles.css](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/css/styles.css>:5150), expanded quiz cards, and the 600px-wide flashcard. They are generally contained, but smaller-tablet testing is the best place to catch cramped content.
+Evidence: CSS Grid and Flexbox are used throughout, with percentages, viewport-based type, and flexible tracks. The global container in [css/tokens.css](css/tokens.css) remains fluid within its 1280px maximum width.
+Suggestions: Continue checking the destination gallery, quiz results, and flashcards at intermediate widths and increased text sizes for cramped content.
+
 5. Responsive Media
 Status: Clearly Meets
-Evidence: Every checked local image reference exists. Images generally use width: 100%, height: 100%, and object-fit: cover or contain within defined aspect-ratio containers. Browser checks at 390px, 768px, and 1280px found no page-level overflow. The Travel Tips hero image and YouTube shell use 16:9 proportions.
-Suggestions: The Culture and Destination images rely heavily on cropping, so inspect important focal points rather than only the document overflow. If a subject is frequently cut off, consider adjusting individual object-position values or preserving more of the original source image.
+Evidence: Images generally use responsive containers and object-fit in [css/styles.css](css/styles.css). Local image references and decoding were checked after optimization at mobile and desktop widths. The unique image assets referenced by the website were reduced from 161.80 MB to 7.87 MB; original photographs were retained, so the images folder itself remains larger.
+Suggestions: Review important focal points in the Culture and Destination crops at different widths and high-density screens. The project owner reports that images load faster on the published website; no before-and-after live timing measurements were provided.
+
 6. Navigation & UX
 Status: Clearly Meets
-Evidence: All six pages use the same Home, Destinations, Culture, Food, Travel Tips, and About link order. The current page receives aria-current="page", visible in [travel-tips.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/travel-tips.html>:24) and the other page headers. Browser testing confirmed the menu starts collapsed at mobile sizes and opens to show all six links. Desktop loads show the navigation links without the Menu summary.
-Suggestions: A small footer/nav label consistency review would be helpful. The footer navigation omits some items on certain breakpoints or visual layouts, although it generally links to Explore and Your Journey consistently. There are no obvious broken internal paths.
+Evidence: The six pages use the same Home, Destinations, Culture, Food, Travel Tips, and About link order and identify the current page with aria-current. Local mobile and desktop navigation and keyboard use were tested.
+Suggestions: Continue checking navigation and direct links on the current live deployment, including at intermediate widths and with keyboard-only navigation. The navigation toggle is not counted as the required non-navigation interaction.
+
 7. Required Interactive Element
 Status: Clearly Meets
-Evidence: The project includes several meaningful non-navigation interactions:
-The six-question destination travel quiz in [js/main.js](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/js/main.js>:1), with progress, filtering, results, editing, and restarting.
-Destination selection and gallery filtering in [js/destinations.js](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/js/destinations.js>:1).
-Food tabs and gallery controls in [js/food.js](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/js/food.js>:1).
-The Travel Tips flashcard and FAQ in [js/travel-tips.js](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/js/travel-tips.js>:1).
-Media-credit and FAQ accordions use native details.
-Suggestions: The strongest project-level result is the Home quiz. Continue verifying that all radio selections remain understandable through keyboard-only use and that the quiz result receives clear focus after rendering. The flashcard is functional with Enter and Space and has reduced-motion behavior.
+Evidence: Meaningful non-navigation features include the six-question travel quiz in [js/main.js](js/main.js), destination map and gallery filters in [js/destinations.js](js/destinations.js), music selector in [js/culture.js](js/culture.js), Food tabs and gallery in [js/food.js](js/food.js), and Travel Tips flashcards and FAQ in [travel-tips.html](travel-tips.html). Local mobile and desktop tests exercised the quiz, map, filters, dish tabs, gallery controls, music selector, and flashcards; keyboard interaction was also tested.
+Suggestions: Continue testing keyboard focus, screen-reader announcements, reduced motion, and the complete quiz flow after changes. Retest the Culture videos on the current deployment; selection and fallback-link updates do not by themselves confirm video playback.
+
 8. Scanability & Visual Hierarchy
 Status: Clearly Meets
-Evidence: Eyebrows, large h1 and h2 headings, compact descriptions, and alternating full-width section backgrounds create clear entry points across the site. Interactive results, cards, tabs, accordions, and CTA sections are visually separated by headings and spacing.
-Suggestions: Some long pages contain many similarly sized cards. Strengthen hierarchy by ensuring that a section's h2 is always followed immediately by a concise introductory block and that only the primary result or selected state receives the strongest visual emphasis. This is especially useful on destinations.html and index.html.
+Evidence: Eyebrows, large h1 and h2 headings, compact descriptions, and alternating section backgrounds create clear entry points. Results, cards, tabs, accordions, and calls to action are grouped with headings and spacing.
+Suggestions: On longer pages such as [destinations.html](destinations.html) and [index.html](index.html), continue checking that section headings and selected states remain easy to distinguish.
+
 9. Layout & Gestalt Principles
 Status: Clearly Meets
-Evidence: Alignment and grouping are generally consistent: card grids share gutters, section headings sit above related content, and paired image-and-text compositions maintain intentional spacing. The staggered Food desserts and editorial Destination features create useful asymmetry without losing grouping.
-Suggestions: A few large visual sections use unusually different card dimensions. Compare the Destination gallery panels, Food street cards, and Travel Tip essentials so that cards at each breakpoint feel intentionally related rather than merely coincidentally placed. The existing spacing tokens should continue to govern these relationships.
+Evidence: Card grids share gutters, section headings sit above related content, and image-and-text compositions maintain intentional spacing. Food desserts and Destination features use asymmetry while keeping related content grouped.
+Suggestions: Compare card dimensions and spacing at each breakpoint to ensure differences look intentional; continue using the existing spacing tokens.
+
 10. Content – Pages & Media
 Status: Clearly Meets
-Evidence: [project.md](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/project.md>:23) identifies the six-page structure and the sitemap is represented by actual pages. There are abundant relevant photographs, inline SVG illustrations, YouTube embeds, and one interactive map. The media is generally tied directly to Dominican destinations, food, culture, or travel.
-Suggestions: The Culture YouTube embeds report unavailable in the embedded player, so this is a functional content weakness even though the fallback links remain useful. There is also stale planning language in [project.md](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/project.md>:93) and [sitemap.md](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/sitemap.md>:19), suggesting a Home carousel that is not actually a carousel. Those documents should describe what the final site does, not only what was proposed.
+Evidence: [project.md](project.md) and [sitemap.md](sitemap.md) describe six pages, all of which exist. The project brief calls for at least four real photographs and additional media; the site includes numerous relevant photographs, an interactive map, and YouTube embeds. The planning documents now describe the static Home collage and Culture music selector rather than an implemented Home carousel or separate Culture gallery.
+Suggestions: The project owner confirmed both embedded videos worked on Netlify before the latest updates. Their playback on the current deployment still needs a fresh manual check; retain the direct YouTube fallback links.
+
 11. Typography Implementation
 Status: Clearly Meets
-Evidence: [css/tokens.css](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/css/tokens.css>:121) defines Bricolage Grotesque for headings and Plus Jakarta Sans for body text. Headings use a tight 1.1 line-height, while body text uses 1.6. Fluid heading sizes appear throughout css/styles.css.
-Suggestions: The global overflow-wrap: anywhere rule in [css/tokens.css](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/css/tokens.css>:138) can split words anywhere unless a page overrides it. Several headings already override it, but continue auditing unusual components such as quiz names and card descriptions at narrow widths.
+Evidence: [css/tokens.css](css/tokens.css) defines Bricolage Grotesque for headings and Plus Jakarta Sans for body text, with heading line-height of 1.1 and body line-height of 1.6. Heading sizes use fluid values throughout the stylesheet.
+Suggestions: The global overflow-wrap rule can split words unless a component overrides it. Continue checking quiz names, card descriptions, and other narrow text at small widths and increased text sizes.
+
 12. Color Palette Implementation
 Status: Clearly Meets
-Evidence: The major palette is consistent: deep teal, Caribbean turquoise, tropical pink, soft coral, coconut cream, and mango yellow. Page backgrounds and components repeat these tokens rather than introducing many unrelated colors. Primary buttons, section accents, and dark footer areas remain visually coherent.
-Suggestions: There are a few red and pink values that appear close but not identical. Keep primary actions tied to a small set of existing button tokens rather than mixing hover-state shades more freely. The About palette section accurately gives students a place to understand these choices.
+Evidence: The Caribbean palette consistently uses deep teal, turquoise, tropical pink, soft coral, coconut cream, and mango yellow. Page backgrounds and components largely reuse the design tokens.
+Suggestions: Keep primary actions and hover states tied to existing tokens, and check new colors against the surrounding backgrounds before using them.
+
 13. Accessibility – Alt Text
-Status: Partially Meets
-Evidence: Most meaningful photographs have descriptive alt text, including destinations and hero images in [index.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/index.html>:99), [destinations.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/destinations.html>:196), [culture.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/culture.html>:74), and [food.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/food.html>:291). No image was missing an alt attribute and no local image references were broken. Two quiz result images begin with empty alt attributes in [index.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/index.html>:181), but JavaScript supplies meaningful alt text when results render.
-Suggestions: Review whether the Dominican Republic map at [destinations.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/destinations.html>:71) is decorative or informative. It should receive an empty alt if fully explained elsewhere and a short descriptive alt if the map itself conveys location information.
-14. Accessibility – Color Contrast & Legibility
 Status: Clearly Meets
-Evidence: Representative combinations perform as follows:
-#00353A on #FFFAF4: approximately 12.88:1, strong.
-#005B63 on #FFFAF4: approximately 7.56:1, strong.
-#00353A on #BDEFF5: approximately 10.72:1, strong.
-#00353A on #FFB8A8: approximately 8.07:1, strong.
-#00353A on #FFB52E: approximately 7.58:1, strong.
-#00353A on #FF6577: approximately 4.70:1, just above the normal-text threshold.
-#FFFFFF on #005B63: approximately 7.85:1, strong.
-#FFFAF4 on #004147: approximately 10.95:1, strong.
-#807C77 focus ring on #FFFAF4: approximately 3.99:1, adequate for the UI focus indicator.
-Suggestions: The tropical-pink button combination is close to the 4.5 boundary, so it should be avoided for small or low-weight text unless it is later retested with browser anti-aliasing and real text. The dark teal, cream, mango, and turquoise combinations have strong margins and should remain the safest primary choices.
+Evidence: Meaningful photographs have descriptive alt text, including examples in [index.html](index.html), [destinations.html](destinations.html), [culture.html](culture.html), and [food.html](food.html). The two Home quiz result images now have valid sources and descriptive fallback alt text; JavaScript replaces these with the selected destinations' images and descriptions.
+Suggestions: Continue reviewing alt text for accuracy and context. The map image in [destinations.html](destinations.html) has empty alt text; manually confirm that the surrounding controls convey the intended information without relying on the decorative map image.
+
+14. Accessibility – Color Contrast & Legibility
+Status: Partially Meets
+Evidence: Representative foreground/background combinations were calculated as follows; all listed text pairs meet the 4.5:1 normal-text minimum:
+- Body text: #00353A on #FFFAF4, approximately 12.88:1.
+- Teal links: #005B63 on #FFFAF4, approximately 7.56:1.
+- Dark teal on pale turquoise #BDEFF5: approximately 10.72:1.
+- Dark teal on soft coral #FFB8A8: approximately 8.07:1.
+- Dark teal on mango #FFB52E: approximately 7.58:1.
+- Dark teal on tropical pink #FF6577: approximately 4.70:1.
+- White #FFFFFF on teal #005B63: approximately 7.85:1.
+- Cream #FFFAF4 on dark teal #004147: approximately 10.95:1.
+- Focus ring #807C77 on cream #FFFAF4: approximately 3.99:1, above the 3:1 non-text indicator threshold.
+Suggestions: The pink button combination is close to the normal-text threshold. These samples are not a complete audit: manually check all navigation and button states, image overlays, and focus indicators against their actual adjacent colors.
+
 15. Published on Netlify via GitHub
-Status: Not enough information to judge
-Evidence: No Netlify URL was provided, and no deployment configuration or live hosted URL was included in the workspace information reviewed.
-Suggestions: After deployment, test the live URL for missing assets, direct route loading, the Media Credits anchor, YouTube fallback links, and all navigation links.
+Status: Clearly Meets
+Evidence: The project owner reports that the site is published through GitHub and Netlify and that the live HTML validator reports an externally injected Netlify HUD script. No HUD script was found in the local HTML files. No live URL was provided for independent verification.
+Suggestions: Verify the current deployed source and Netlify settings to confirm where the HUD is injected, and retest live navigation, direct routes, assets, Media Credits, and video playback. The reported live image-speed improvement has not been independently timed.
+
 16. Optional Comments on Overall Design Polish
 Status: Clearly Meets
-Evidence: The site feels cohesive and polished: the repeated Caribbean palette, asymmetrical editorial sections, rounded media, deliberate spacing, and consistent current-page navigation create a professional visual identity. The local media, motion effects, and interactive components are integrated rather than isolated.
-Suggestions: Polish the final documentation and solve the two Culture embed failures before submission. These are the two areas most likely to make an otherwise strong project feel incomplete.
+Evidence: Subjectively, the repeated Caribbean palette, editorial sections, rounded media, deliberate spacing, and current-page navigation create a cohesive visual identity.
+Suggestions: Maintain the existing visual rhythm while completing the remaining live checks and licensing review.
+
 Biggest 3–5 improvement priorities
-Resolve the unavailable Culture YouTube embeds in [culture.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/culture.html>:207) and [js/culture.js](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/js/culture.js>:141). Keep confirmed fallback links, but do not substitute unverified video IDs.
-Complete licensing and source verification in About credits. [about.html](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/about.html>:424) already exposes unresolved items; finish only those with confirmed evidence and clearly preserve the existing AI and modification notices.
-Update the planning documents to match the final site. [project.md](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/project.md>:93), [sitemap.md](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/sitemap.md>:19), and [design.md](<C:/Users/Admin/OneDrive/Escritorio/Project 4 MMP 240/design.md>:218) should remove stale references to an implemented Home carousel or Culture gallery if those features do not exist as specified.
-Deploy to Netlify through GitHub and test the published site. This is not visible evidence in the local files, but final verification should cover asset paths and direct navigation.
-Run a final accessibility and validator pass. The HTML structure and color contrast are generally strong, but this will catch image-alt edge cases, heading hierarchy details, and subtle form or iframe labeling issues.
+1. Confirm Adobe Stock public redistribution, portfolio, and repository permissions; acquisition under an Education License alone does not establish public redistribution rights. Preserve the credits, AI disclosures, and modification notices in [about.html](about.html).
+2. Retest both Culture embeds and their fallback links on the current Netlify deployment; previous playback confirmation predates the latest updates.
+3. Inspect the deployed HUD script and Netlify configuration, and check live routes and assets against the local site.
+4. Complete manual accessibility checks, especially screen-reader interaction, image-overlay contrast, focus visibility, and alt-text context.
+5. Continue responsive checks at intermediate widths and, if performance evidence is needed, measure live image loading with comparable before-and-after tests.
